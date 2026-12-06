@@ -1,0 +1,27 @@
+<svg width="844" height="567" viewBox="0 0 844 567" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-6" y="-6" width="856" height="579"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(3px);clip-path:url(#bgblur_0_198_95_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="6">
+<rect x="1" y="1" width="842" height="565" rx="19" fill="black" fill-opacity="0.2"/>
+<rect x="1" y="1" width="842" height="565" rx="19" stroke="#FAEB6C" stroke-width="2"/>
+<mask id="stroke0_198_95" fill="white">
+<path d="M31.6287 62.4545H31V44H115.876V62.4545H815V537H31.6287V62.4545Z"/>
+</mask>
+<path d="M31.6287 62.4545V537H815V62.4545H115.876V44H31V62.4545H31.6287Z" stroke-width="6" stroke="#FAEB6C" mask="url(#stroke0_198_95)"/>
+<path d="M31 62.5653H115.727V44H200.454V62.5653H813V130.196H31V62.5653Z" fill="#ACE5EA"/>
+<mask id="stroke1_198_95" fill="white">
+<path d="M31 62.5653H115.727V44H200.454V62.5653H813V130.196H31V62.5653Z"/>
+</mask>
+<path d="M31 62.5653V130.196H813V62.5653H200.454V44H115.727V62.5653H31Z" stroke-width="6" stroke="#ACE5EA" mask="url(#stroke1_198_95)"/>
+<rect x="667.5" y="14.5" width="35" height="35" stroke="#FAEB6C"/>
+<path d="M672.76 42.8008L697.24 42.8008" stroke-width="5" stroke="#FAEB6C"/>
+<rect x="131" y="76" width="579" height="36" rx="18" fill="black" fill-opacity="0.2"/>
+<rect x="779.5" y="14.5" width="35" height="35" stroke="#FAEB6C"/>
+<path d="M786.2 26.24L806.36 44.96" stroke-width="3" stroke="#FAEB6C"/>
+<path d="M807.08 26.24L786.92 44.24" stroke-width="3" stroke="#FAEB6C"/>
+<rect x="723.5" y="14.5" width="35" height="35" stroke="#FAEB6C"/>
+<path d="M728.76 42.8008L753.24 42.8008" stroke-width="5" stroke="#FAEB6C"/>
+<path d="M730.2 41.3595V25.5195H751.8V41.3595" stroke-width="2" stroke="#FAEB6C"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_198_95_clip_path" transform="translate(6 6)"><rect x="1" y="1" width="842" height="565" rx="19"/>
+</clipPath></defs>
+</svg>

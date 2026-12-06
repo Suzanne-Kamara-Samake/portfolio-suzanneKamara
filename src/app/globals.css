@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --bg-header: radial-gradient(173.05% 118.26% at 72.71% 93.26%, #575757 0%, #151111 41.83%);
+   /* primary */
+    --rose: #FF1869DB;
+    --non-photo-blue:#A0DEE0;
+    --old-lace:#FAF9EB;
+    --porcelain:#EEECED;
+    --neutral-mimi-pink:#F9DCDC;
+    --neutral-dioxazine-purple:#5B2968;
+    --sunshine-yellow:#FAEB6C;
+
+    /* neutral */
+    --neutral-white:#FFFFFF;
+    --neutral-black:#171717;
+
+    /* ghost */
+    --ghost-white:#FFFFFF40;
+    --ghost-mimi-pink:#F9DCDC99;
+    --ghost-dioxazine-purple:#A793A240;
+
+    /* gradient */
+    --pearl:radial-gradient(50% 50% at 50% 50%, #ACE5EA 0%, #F9DCDC 100%);
+    --rainbow:radial-gradient(50% 50% at 50% 50%, #ACE5EA 20.19%, #FAEB6C 81.25%, #F9DCDC 100%);
+    --bg-header:radial-gradient(173.05% 118.26% at 72.71% 93.26%, #575757 0%, hsl(204.6512deg 72.0192% 9.6154%) 41.83%);
+
+    --krona-one: 'Krona One', sans-serif;
+    --miss-fajardose: 'Miss Fajardose', cursive;
+    --noto-sans: 'Noto Sans', sans-serif;
+    --anonymous-pro:'Anonymous Pro', sans-serif;
+
+}
+
+@theme inline {
+  
+ /* primary */
+    --color-rose: #ff1869db;
+    --color-non-photo-blue:var(--non-photo-blue);
+    --color-old-lace:var(--old-lace);
+    --color-porcelain:var(--porcelain);
+    --color-neutral-mimi-pink:var(--neutral-mimi-pink);
+    --color-neutral-dioxazine-purple:var(--neutral-dioxazine-purple);
+    --color-sunshine-yellow:var(--sunshine-yellow);
+
+    /* neutral */
+    --color-neutral-white:var(--neutral-white);
+    --color-neutral-black:var(--neutral-black);
+
+    /* ghost */
+    --color-ghost-white:var(--ghost-white);
+    --color-ghost-mimi-pink:var(--ghost-mimi-pink);
+    --color-ghost-dioxazine-purple:var(--ghost-dioxazine-purple);
+
+    /* gradient */
+    --color-pearl:var(--pearl);
+    --color-rainbow:var(--rainbow);
+    --color-bg-header:var(--bg-header);
+
+    --font-krona-one: var(--krona-one);
+    --font-miss-fajardose: var(--miss-fajardose);
+    --font-noto-sans: var(--noto-sans);
+    --font-anonymous-pro: var(--anonymous-pro);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+   
+  }
+}
+
+body {
+  margin: 0;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header::backdrop{
+
+}
+
+[data-description-scroller] {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior: contain;
+}
+
+[data-description-scroller]::-webkit-scrollbar {
+  display: none;
+}
+
+[data-contact-scroll] {
+  scrollbar-color: rgba(91, 41, 104, 0.6) rgba(249, 220, 220, 0.35);
+  scrollbar-width: thin;
+}
+
+[data-contact-scroll]::-webkit-scrollbar {
+  width: 6px;
+}
+
+[data-contact-scroll]::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: rgba(91, 41, 104, 0.6);
+}
+
+[data-contact-scroll]::-webkit-scrollbar-track {
+  background: rgba(249, 220, 220, 0.35);
+}

@@ -1,0 +1,203 @@
+Entreprenariat
+
+
+Chapitre 2 :
+
+Les 7 étapes de la création d'entreprises
+Idéation (prise de recule, connaissance de soi, de son métier
+calibrer financièrement le projet
+le juridique: choisir la forme juridique de l'entreprises (société: SARL, ….; autoentrepreneurs …)
+modèle économique (étude de marché)
+immatriculation
+
+Le document fil rouge : plan d'affaire (business plan) détaille l'ensemble des étapes de la création de  l'entreprise (CV, modèle économique, étude de marché, …)
+
+A/ La stratégie et le modèle économique
+business model = décrit la logique générale de fonctionnement de l'entreprise, de sa stratégie
+	Comment l' entreprise créé, délivre et capture de la valeur (Alexander … Yves… qui sont à l'origine du business model Canvas)
+La désirabilité:
+Segment client
+Proposition de valeur
+Relation client /expérience client
+Canaux (distribution et communications)
+La faisabilité:
+Ressources clés
+Activités clés
+Les partenaires
+La viabilité
+Coûts
+Sources de revenus
+différents types de business models, par ex B to C, B to B, cashback
+
+B/ Le 'Business Model Canva' (BMC)
+C'est une cartographie qui permet de synthétiser le model économique
+Vérifier la vraisemblance du projet (les informations du BMC doivent être cohérente entre elles )
+Trouver une ou plusieurs innovations
+C'est un support qui aide à la construction d'un pitch
+en générale on commence par proposition de valeur et clients (on essaie de faire des portraits robot, personae, des groupe homogènes de clients )
+activités clés (compétences nécessaire à l'entreprises, comme une fiche de post)
+partenaires clés(fournisseurs, sous-traitant, les syndicats/fédération professionnel,.... parfois des clients(ex: asso ou club ou se trouvent nos clients cibles)
+
+client =
+consommateur = utilisateur final
+acheteur/ payeur
+influenceur/ ambassadeur/ prescripteur (opérations de parrainage)
+voir la diapositive p.14
+
+formule de proposition de valeur diapo 28
+
+l'expérience client:
+diapo 30
+SBAM(Sourire , bonjour, aurevoir, merci
+
+diapo 39 marketing mixte (les 4 pppp qui devient 7p voir meme 10p ) et diapo 40
+people
+process
+physical evidence
+purple cow -> particularité assumé
+permission marketing*partnership
+
+Chapitre 3: Savoir construire un prévisionnel financier et trouver un financement adapté
+plan de financement de démarrage/initial
+Compte de résultat
+Tableau/plan de trésorerie
+Plan de financement
+Règle d'or (pour le plan de financement de démarrage):
+le totale  dans les besoins doit être égale au totale des ressources
+les montants indiqués sont en hors taxes
+Le plan de financement sert a lister les premiers investissements indispensables pour lancer son activité
+Dans le  plan de financement, les besoins permettent d'estimer le coût du projet pour le démarrage
+immobilisation correspond aux investissements en compta
+les achats sont ajoutés dans le plan de financement si ils valent aux moins 500€ hors taxes
+la caution est un contrat signé pour se porter garant
+
+Frais de premier établissement: ex: honoraire juridique, frais d'agences, honoraire d'agence immobilière, frais de garantie
+Immobilisation incorporelles (prestation intellectuels):  conception des outils de communication (charte graphique, site web,...), achat d'un logiciel (cela ne concerne que des achat durable dans le temps)
+Immobilisation corporelles: bureaux chaises, achat d'un véhicule, travaux
+Immobilisation financière (ex: dépôt de garantit)
+
+le fond de commerce, lors du rachat d'un business est incorporelle pour la renommé, et corporelle pour le matériel
+les autres besoins
+BFR (Besoins en fond de roulement): stock de départ, marchandise, matière première = matelas d'argent de sécurité a prévoir dès le démarrage, ce dernier doit être maintenu en permanence (pour financer le cycle d'exploitation ) permet d'endosser le loyer, le personnel ... malgré le décaissement des factures (voir diapo 10, diapo 13, diapo 15)
+exemple de métier ou le BFR est égale à 0 (l'entreprise encaisse plus vite l'argent quel ne paix ses factures): les métiers de la grande distribution. Ils ont donc une Ressource de Fond de Roulement. Ils finissent bien souvent a fournir des services bancaires
+le bfr est calculé une fois qu'on a fait le compte de résultat
+
+Les ressources
+Permet d'estimer les modalités de financements
+les fonds propres/ apports perso =épargne( livret A, PEL, argent perso, assurance vie, PEA, compte titre, livret jeune, livret LDDS, prêt familiale ou  dons familiaux (love money)), crowd funding (ex: ulul, jadopteunprojet.com,tipi ), investisseurs/business angels", les comptes courants d'associés
+il faudrait en règle général 20 à 30 % des ressources pour convaincre les banquiers
+Le quasi fonds propres
+Le prêt d'honneur : prêt personnel (pas au nom de l'entreprise), porté par le dirigeant majoritaire de l'entreprise
+c'est un prêt gratuit, c'est à dire avec un taux d'intérêt à 0%
+remboursable entre 3 et 5 ans
+prêt effectué en Hautes Viennes // réseau initiative hautes vienne, réseau entreprendre limousin, France active
+le prêt d'honneur complète un prêt bancaire (il faut être en cours de décision avec la banque)
+pour éviter d'augmenter ses impôts: on récupère l'argent avec lequel il faut rembourser le prêt depuis un compte courant d'associé
+aide à tendre vers les 20 % d'apport
+ce sont des quasi fond propres car les banques considère les fond comme un gonflements des fonds
+ça et les fond propres concernent plutôt le BFR, le stock et les frais de premier établissement
+si la société fait faillite avant les trois ans, les entreprises de prêt d'honneurs peuvent aller voir le dirigeant à l'origine du prêt
+L'emprunt c'est les banques (diapo 23)
+ les prêts durent 5 à 7 ans
+idéalement le banquier va surtout vouloir financer  dans les besoins ce qu'il peut revendre en cas de faillite (immobilisation corporelles et incorporelles)
+taux moyen du taux du prêt bancaire : 4 à 4,5 %
+voir diapoo 24: l'offre est complété avec une exigence de garantie
+Garanties Réelles
+gage: mise en gage d'une immobilisation corporelle (la voiture prévu à l'achat dans le plan de financement) => si il y a faillite, la voiture va être vendu à l'enchère. Le gage ne dépasse pas 5 ans
+hypothèque légale: vente du bien immobilier (notamment un locale commerciale ou la construction d'un bâtiment
+Nantissement : pour le cas de l'assurance vie, dans le cas d'une fallite, un blocage partiel ou total de l'assurance vie est fait (peut importe la banque ou est cette assurance vie)
+le banquier regarde les trois dernier moi de l'historique bancaire
+Organisme de caution mutuelle: organisme qui se porte caution pour une partie de la défaillance (50 à 70 % du risque) le porteur de projet leur paie des frais
+Cautions personnelles/solidaire
+les individus s'engage (en générale sur trois ans ) à rembourser le prêt en cas de faillite à une vingtaine de pourcent
+le mécénat n'en fait pas partie (ce n'est pas un outil pour la création d'entreprise)
+
+Compte de résultat prévisionnel
+C/ Zoom sur le prévisionnel de création d'entreprise
+on se projeté sur trois ans
+rappel: résultat inferieur à 0 = perte, et supérieur = bénéfice
+permet au banquier de porter un jugement sur la rentabilité ou non du projet d'entreprise (diapo 26)
+produit d'exploitation = total du chiffre d'affaire
+chiffre d'affaire = recettes brut/ hors taxe
+prix de vente du produit * quantité vendu (ou nb de clients)
+ce qui a été facturé par la société
+hors taxe
+charges d'exploitation = charges
+achat consommé = renouvellement du stock annuel
+les charges sont en Hors taxe
+Cotisations social payées à l'URSSAF et redistribué aux organismes pour la protection de la retraite(CARSAT), CPAM ou MSA et CAF(en gros l'URSSAF elle même)
+Résultat d'exploitation
+emprunt (on ne met que le remboursement des intérêts )
+
+Focus sur la notion de marge
+marge BRUTE = prix de vente hors taxe - prix d'achat (on ne prend en compte les autres charges
+Taux de marge brute = (marge brute /CA)*100 = taux de marque commercial
+peut s'exprimer en coefficient multiplicateur (par ex: *3, *0,5 -> prix de vente / prix d'achat
+prix de vente = chiffre d'affaire
+voir diapo 31
+voir fiche pratique marge/coeff
+Tableau de trésorerie
+vision du compte bancaire de l'entreprise
+CA, emprunt, dépenses
+pour vérifier que la société n'est jamais à découvert
+tout est en TTC
+
+pour la prochaine fois, marge, cotisation sociale, fiche de paix, emprunt bancaire ....
+
+Chapitre 4: Les points clés du juridique, du fiscal, du social et de a règlementation de la création d'entreprises
+
+A/ Les grands ...
+qu'est-ce qu'une entreprise ? (voir diapo 4)
+Une forme juridique = SARL SAS EURL/SARLU SASU EI SNC( tabac) SA
+Un ou des propriétaires (entrepreneurs individuel, associé, actionnaires)
+	associé est utilisé exclusivement pour les eurl sarl ou snc
+Une responsabilité financière du ou des propriétaire(s) = lié aux apports pour la constitution du capital social, la responsabilité en tant que proprio est limité à l'apport
+Au moins un représentant légale (= un mandataire sociale) ayant une responsabilité civile et pénale. gérant et cogérant pour associé, président et directeur général pour actionnaire, ce/ces derniers apparaissent sur le Kbis
+	le mandataire social dirige la boite. en cas d'infraction c'est lui qui est sanctionné
+Un statut social du représentant légal
+	TNS (Travailleur non  salarié
+	régime général (assimilé salarié) (dans le cas des SASU,SAS,SA....)
+un régime fiscal
+
+diapo 5
+
+Quelles conditions pour les créer ?
+diapo 6 et 7
+pas de casier judiciaire (on demande une déclaration sur l'honneur de non condamnation) diapo 8
+dans le cas d'une pers qui n'as pas la nationalité fr ou eu, il faut un carte de séjour (visa talent, mariage, étudiant...) lien sur diapo 8
+clause d'exclusivité: interdit le cumul d'activité, interdiction donc de créer une entreprise
+
+dividende = matérialisation de la distribution du bénéfice
+associé/ actionnaire peut prendre des décision en fonction de leur apports
+associé/ actionnaire sauf si il a signé un contrat de travail n'as pas le droit d'avoir un salaire
+associé/ actionnaire n'as pas le droit de travailler dans l'entreprise (sinon c'est du travail dissimulé/ au black
+	pour pouvoir travailler dans l'entreprise il faut être mandataire social ou salarié
+
+clause de non concurrence= le salarié n'as pas le droit de montrer une entreprise que fait la même activité que l'employeur: elle doit être limité dans le temps, dans l'espace géographique et rémunérée (entre 6 mois et 2 ans)
+obligation de loyauté
+propriété intellectuelle
+diapo 10
+
+B/Les grandes distinctions entre "entreprise individuelle" et "société"
+	l'entreprise individuelle = personnalité physique
+	société = personnalité moral
+	(voir diapo 12) 70% des créateur choisissent de créer d'abord une Entreprise individuelle
+	EIC = nécessite un expert comptable(on déclare le bénéfice
+	EI Micro = compta simplifié: seule le chiffre d'affaire est déclaré dans les impôts à l'URSSAF
+	reforme du système de l'entreprise individuelle le 14 mai 2022: avant cette date il y avait mélange du patrimoine perso et pro
+		avant en cas de dettes ils pouvaient regarder le patrimoine perso si nécessaire (diapo 15)
+	depuis 2023 la résidence principale est insaisissable (sauf en cas d'hypothèque )
+	diapo 17
+	maintenant il y a séparation des deux patrimoines, et en cas de liquidation judiciaire, seul le patrimoine professionnel est concerné
+	diapo 19 (abus de biens sociaux, banqueroutes, concurrence déloyale
+définition de la société
+(diapo 22)
+code civil (article 1832)
+instituée= crée
+holding, société mère/ société fille
+
+affectio societatis
+
+il n'estr pas possible de faire travailler gratuitement une person ne dans votre entreprise même si elle est d'accord (47
+les benevolat n'est autorisé que dans une association
+il
