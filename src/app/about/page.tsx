@@ -37,7 +37,7 @@ export default function About() {
           />
         </MotionReveal>
         <MotionReveal
-          className="absolute left-[10%] top-[7%] z-20 aspect-[543/406] w-[50%] max-md:relative max-md:left-auto max-md:top-auto max-md:h-[min(29dvh,175px)] max-md:aspect-auto max-md:w-[min(90vw,234px)] max-md:flex-none"
+          className="absolute left-[20%] top-[20%] z-20 aspect-[543/406] w-[50%] max-md:relative max-md:left-auto max-md:top-auto max-md:h-[min(29dvh,175px)] max-md:aspect-auto max-md:w-[min(90vw,234px)] max-md:flex-none"
           delay={0.15}
           direction="left"
         >
@@ -51,7 +51,7 @@ export default function About() {
           />
         </MotionReveal>
         <MotionReveal
-          className="absolute left-[50%] top-[25%] z-10 w-[45.63%] max-md:relative max-md:left-auto max-md:top-auto max-md:w-fit max-md:max-w-[88vw] max-md:flex-none"
+          className="absolute left-[65%] top-[40%] z-10 w-[45.63%] max-md:relative max-md:left-auto max-md:top-auto max-md:w-fit max-md:max-w-[88vw] max-md:flex-none"
           delay={0.3}
           direction="scale"
         >

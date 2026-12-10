@@ -4,6 +4,10 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import Image from "next/image";
 import LoadingScreen from "../components/LoadingScreen";
+import localFont from 'next/font/local'
+const AnonymousPro = localFont({
+  src: '../assets/AnonymousPro-Regular.ttf',
+})
 
 const LOADING_SCREEN_SESSION_KEY = "portfolio-loading-screen-seen";
 
@@ -57,6 +61,10 @@ export default function Home() {
     lang === "fr"
       ? "Bienvenue sur le portfolio d'une étudiante aspirant à faire du développement web son métier. Je vous invite à en découvrir plus sur moi en cliquant sur le bouton en dessous, ou, sur l'ordinateur ou le personnage à droite. Bonne visite !..."
       : "Welcome to the portfolio of a student aspiring to make web development her profession. I invite you to learn more about me by clicking on the button below, or, on the computer or the character on the right. Enjoy your visit! ...";
+  const navigationHint =
+    lang === "fr"
+      ? "Pour une meilleure expérience, consultez le portfolio sur un écran d’ordinateur."
+      : "For the best browsing experience, view this portfolio on a computer.";
   const shouldAnimatePresentation =
     prefersReducedMotion === false && !isLoadingScreenVisible;
 
@@ -118,6 +126,9 @@ export default function Home() {
           onClick={() => router.push("/about")}
         />
       </section>
+      <p className={`mt-3 text-xxs italic font-extralight ${AnonymousPro.className} text-neutral-mimi-pink/30 max-md:mt-2 max-md:text-xxs lg:absolute lg:left-1/2 lg:top-[3.24%] lg:z-30 lg:mt-0 lg:-translate-x-1/2 lg:whitespace-nowrap lg:text-center `}>
+        {navigationHint}
+      </p>
       <div className="pointer-events-none absolute inset-x-0 bottom-0 left-0 z-20 h-[42%] max-md:relative max-md:inset-auto max-md:mt-auto max-md:flex max-md:min-h-0 max-md:items-end max-md:justify-center max-md:gap-3">
         <div className="absolute bottom-2 right-[2%] w-[30%] max-md:relative max-md:bottom-auto max-md:right-auto max-md:w-[min(50%,34dvh)]">
           <Link
