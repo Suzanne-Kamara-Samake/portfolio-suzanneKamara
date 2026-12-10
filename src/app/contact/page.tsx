@@ -98,9 +98,9 @@ export default function Contact() {
                     >
                         <a
                             className="flex h-full w-full rotate-[8deg] items-center justify-center rounded-[30px] bg-neutral-mimi-pink px-[1.4%] text-center font-noto-sans text-[clamp(16px,1.67vw,24px)] leading-normal text-neutral-dioxazine-purple whitespace-nowrap max-md:rotate-0 max-md:text-[clamp(0.7rem,3.4vw,1rem)]"
-                            href="mailto:susannkam.pro@gmail.com"
+                            href="mailto:suzannekamara.pro@gmail.com"
                         >
-                            susannkam.pro@gmail.com
+                            suzannekamara.pro@gmail.com
                         </a>
                     </MotionReveal>
 
