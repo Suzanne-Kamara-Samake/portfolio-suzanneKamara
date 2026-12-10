@@ -11,7 +11,7 @@ import StarGradient from "../../assets/StarGradient.svg";
 const socialProfiles = [
     {
         label: "GitHub",
-        href: "https://example.com/github",
+        href: "https://github.com/Suzanne-Kamara-Samake",
         icon: (
             <Image
                 alt=""
@@ -24,7 +24,7 @@ const socialProfiles = [
     },
     {
         label: "Linktree",
-        href: "https://example.com/linktree",
+        href: "https://linktr.ee/suzanneKamara",
         icon: (
             <Image
                 alt=""
@@ -35,13 +35,13 @@ const socialProfiles = [
             />
         ),
     },
-    {
-        label: "Neocities",
-        href: "https://example.com/neocities",
-    },
+    // {
+    //     label: "Neocities",
+    //     href: "https://example.com/neocities",
+    // },
     {
         label: "LinkedIn",
-        href: "https://example.com/linkedin",
+        href: "https://www.linkedin.com/in/suzanne-samake-029719272/",
         icon: (
             <Image
                 alt=""
@@ -52,19 +52,19 @@ const socialProfiles = [
             />
         ),
     },
-    {
-        label: "Behance",
-        href: "https://example.com/behance",
-        icon: (
-            <Image
-                alt=""
-                className="h-[clamp(27px,2.92vw,42px)] w-auto"
-                height={42}
-                src="/footer/behance.svg"
-                width={37}
-            />
-        ),
-    },
+    // {
+    //     label: "Behance",
+    //     href: "https://example.com/behance",
+    //     icon: (
+    //         <Image
+    //             alt=""
+    //             className="h-[clamp(27px,2.92vw,42px)] w-auto"
+    //             height={42}
+    //             src="/footer/behance.svg"
+    //             width={37}
+    //         />
+    //     ),
+    // },
 ];
 
 export default function Contact() {
