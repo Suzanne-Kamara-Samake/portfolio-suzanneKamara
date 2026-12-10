@@ -154,7 +154,7 @@ export default function Contact() {
                     <Button
                         className="h-[clamp(56px,6.11vw,88px)] gap-[clamp(12px,1.39vw,20px)] rounded-[53px] bg-[#fff7dd] px-[clamp(20px,2.22vw,32px)] py-[10px] text-[clamp(18px,2.78vw,40px)] text-neutral-dioxazine-purple backdrop-blur-[2px] max-md:h-14 max-md:gap-3 max-md:px-5 max-md:py-2 max-md:text-lg"
                         download="CV - Suzanne KAMARA.pdf"
-                        href="/CV%20-%20Suzanne%20KAMARA.pdf"
+                        href="/cv.pdf"
                         icon={
                             <Image
                                 alt=""
