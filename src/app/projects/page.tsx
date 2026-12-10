@@ -1,5 +1,6 @@
 import Carousel from "../../components/Carousel";
 import LanguageToggle from "../../components/layout/LanguageToggle";
+import MotionReveal from "../../components/MotionReveal";
 import PageTitle from "../../components/ui/PageTitle";
 
 export default function Projects() {
@@ -20,11 +21,16 @@ export default function Projects() {
                         className="max-md:h-12 max-md:w-[84px] max-md:text-sm"
                     />
                 </div>
-                <PageTitle
-                    accent1="My"
-                    className="absolute left-[17.1%] top-[4.5%] z-10 whitespace-nowrap max-md:relative max-md:left-auto max-md:top-auto max-md:self-start max-md:whitespace-normal max-md:text-[clamp(1rem,6vw,2rem)] max-md:leading-none max-md:tracking-[-0.06em]"
-                    title="Projects"
-                />
+                <MotionReveal
+                    className="absolute left-[17.1%] top-[4.5%] z-10 w-max max-md:relative max-md:left-auto max-md:top-auto max-md:self-start"
+                    delay={0.05}
+                >
+                    <PageTitle
+                        accent1="My"
+                        className="whitespace-nowrap max-md:whitespace-normal max-md:text-[clamp(1rem,6vw,2rem)] max-md:leading-none max-md:tracking-[-0.06em]"
+                        title="Projects"
+                    />
+                </MotionReveal>
                 <div className="absolute left-[14%] top-[20%] w-[84%] max-w-[1200px] max-md:relative max-md:left-auto max-md:top-auto max-md:w-full">
                     <Carousel />
                 </div>

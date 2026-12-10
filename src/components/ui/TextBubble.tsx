@@ -26,7 +26,7 @@ export default function TextBubble(
                 width={573}
             />
             <p
-                className={`${AnonymousPro.className} absolute left-[-1.1%] top-[19.48%] m-0 w-[96.7%] text-[clamp(10px,min(1.67vw,2.5dvh),24px)] leading-[normal] text-neutral-dioxazine-purple`}
+                className={`${AnonymousPro.className} absolute left-[-1.1%] top-[5%] m-0 w-[96.7%] text-[clamp(3px,min(1.67vw,2.5dvh),24px)] leading-[1.3] text-neutral-dioxazine-purple max-md:leading-[normal]`}
             >
                 {content}
             </p>

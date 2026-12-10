@@ -2,7 +2,8 @@
 
 import Image from "next/image";
 import localFont from "next/font/local";
-import { useEffect, useRef, useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useLanguage, type Language } from "./LanguageProvider";
 import carouselBackground from "../assets/carousel.svg";
 import evisuImage from "../assets/carousel/evisu.png";
@@ -88,8 +89,8 @@ const slides: ProjectSlide[] = [
             en: "This project was completed as part of a university course. The objective was to take ...",
         },
         technologies: "HTML5 • JAVASCRIPT • MYSQL",
-        websiteUrl: "https://suflix.vercel.app/",
-        githubUrl: "https://github.com/Suzanne-Kamara-Samake/clickandcollectevisu",
+        websiteUrl: "https://suzannekamara.alwaysdata.net/suflix/app/index.html",
+        githubUrl: "https://github.com/Suzanne-Kamara-Samake/SAE2.03",
     },
     {
         image: dataVisuImage,
@@ -107,7 +108,7 @@ const slides: ProjectSlide[] = [
         },
         technologies: "HTML5 • JAVASCRIPT • CSS",
         websiteUrl: "https://datavisu.vercel.app/",
-        githubUrl: "https://github.com/Suzanne-Kamara-Samake/clickandcollectevisu",
+        githubUrl: "https://github.com/Suzanne-Kamara-Samake/SAE3.03",
     },
     {
         image: wishlistMakerImage,
@@ -124,15 +125,17 @@ const slides: ProjectSlide[] = [
             en: "This project was completed as part of a university course. The objective was to take ...",
         },
         technologies: "SYMFONY • DOCKER • MYSQL",
-        websiteUrl: "https://wishlistmaker.vercel.app/",
-        githubUrl: "https://github.com/Suzanne-Kamara-Samake/clickandcollectevisu",
+        websiteUrl: "https://suzannekamara.alwaysdata.net/wishlist-maker/",
+        githubUrl: "https://github.com/SuzanneKamara/R5.06",
         
     },
 ] as const;
 
 export default function Carousel() {
     const { lang } = useLanguage();
+    const shouldAnimate = useReducedMotion() === false;
     const [activeSlide, setActiveSlide] = useState(0);
+    const [slideDirection, setSlideDirection] = useState<-1 | 1>(1);
     const [activeView, setActiveView] = useState<"cover" | "stacks" | "description">("cover");
     const [hasMoreDescription, setHasMoreDescription] = useState(false);
     const descriptionRef = useRef<HTMLParagraphElement>(null);
@@ -141,10 +144,11 @@ export default function Carousel() {
     const slideHeading = slide.heading[lang];
     const slideDescription = slide.description[lang];
 
-    const moveToSlide = (direction: -1 | 1) => {
+    const moveToSlide = useCallback((direction: -1 | 1) => {
+        setSlideDirection(direction);
         setActiveSlide((current) => (current + direction + slides.length) % slides.length);
         setActiveView("cover");
-    };
+    }, []);
 
     useEffect(() => {
         const handleKeyDown = (event: KeyboardEvent) => {
@@ -159,18 +163,16 @@ export default function Carousel() {
                 setActiveView("cover");
             }
             if (event.key === "ArrowLeft") {
-                setActiveSlide((current) => (current - 1 + slides.length) % slides.length);
-                setActiveView("cover");
+                moveToSlide(-1);
             }
             if (event.key === "ArrowRight") {
-                setActiveSlide((current) => (current + 1) % slides.length);
-                setActiveView("cover");
+                moveToSlide(1);
             }
         };
 
         window.addEventListener("keydown", handleKeyDown);
         return () => window.removeEventListener("keydown", handleKeyDown);
-    }, []);
+    }, [moveToSlide]);
 
     useEffect(() => {
         const description = descriptionRef.current;
@@ -209,7 +211,16 @@ export default function Carousel() {
                     width={68}
                 />
             </button>
-            <div className="absolute left-1/2 top-0 aspect-[844/567] w-[84.4%] -translate-x-1/2">
+            <motion.div
+                animate={{ opacity: 1, x: 0, scale: 1 }}
+                className="absolute left-1/2 top-0 aspect-[844/567] w-[84.4%] -translate-x-1/2"
+                initial={{ opacity: 0, x: slideDirection * 32, scale: 0.98 }}
+                key={activeSlide}
+                transition={{
+                    duration: shouldAnimate ? 0.4 : 0,
+                    ease: "easeOut",
+                }}
+            >
                 <div className="absolute left-[3.67%] top-[7.23%] h-[87.48%] w-[92.65%] overflow-hidden">
                     <Image
                         alt={slideTitle}
@@ -353,7 +364,7 @@ export default function Carousel() {
                         />
                     </>
                 )}
-            </div>
+            </motion.div>
             <button
                 aria-label={labels[lang].nextProject}
                 className="absolute right-px top-[43.12%] z-30 flex h-[13.96%] w-[7.9%] items-center justify-center transition-transform hover:scale-110 max-md:size-12"

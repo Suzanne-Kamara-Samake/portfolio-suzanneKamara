@@ -1,6 +1,7 @@
 import Image from "next/image";
 import ContactForm from "../../components/ContactForm";
 import Footer from "../../components/Footer";
+import MotionReveal from "../../components/MotionReveal";
 import LanguageToggle from "../../components/layout/LanguageToggle";
 import Button from "../../components/ui/Button";
 import PageTitle from "../../components/ui/PageTitle";
@@ -90,19 +91,31 @@ export default function Contact() {
                             className="max-md:h-12 max-md:w-[84px] max-md:text-sm"
                         />
                     </div>
-                    <a
-                        className="absolute left-[70%] top-[26.2%] z-20 flex h-[11.5%] w-[29.2%] rotate-[8deg] items-center justify-center rounded-[30px] bg-neutral-mimi-pink px-[1.4%] text-center font-noto-sans text-[clamp(16px,1.67vw,24px)] leading-normal text-neutral-dioxazine-purple whitespace-nowrap max-md:relative max-md:left-auto max-md:top-auto max-md:order-2 max-md:h-[min(10dvh,64px)] max-md:min-h-0 max-md:w-full max-md:max-w-[435px] max-md:rotate-0 max-md:text-[clamp(0.7rem,3.4vw,1rem)]"
-                        href="mailto:susannkam.pro@gmail.com"
+                    <MotionReveal
+                        className="absolute left-[70%] top-[26.2%] z-20 h-[11.5%] w-[29.2%] max-md:relative max-md:left-auto max-md:top-auto max-md:order-2 max-md:h-[min(10dvh,64px)] max-md:min-h-0 max-md:w-full max-md:max-w-[435px]"
+                        delay={0.15}
+                        direction="scale"
                     >
-                        susannkam.pro@gmail.com
-                    </a>
+                        <a
+                            className="flex h-full w-full rotate-[8deg] items-center justify-center rounded-[30px] bg-neutral-mimi-pink px-[1.4%] text-center font-noto-sans text-[clamp(16px,1.67vw,24px)] leading-normal text-neutral-dioxazine-purple whitespace-nowrap max-md:rotate-0 max-md:text-[clamp(0.7rem,3.4vw,1rem)]"
+                            href="mailto:susannkam.pro@gmail.com"
+                        >
+                            susannkam.pro@gmail.com
+                        </a>
+                    </MotionReveal>
 
-                    <a
-                        className="absolute left-[66.7%] top-[74.5%] z-20 flex h-[10%] w-[29.5%] rotate-[-9deg] items-center justify-center rounded-[30px] bg-sunshine-yellow px-[1.4%] text-center font-noto-sans text-[clamp(16px,2.1vw,30px)] leading-normal text-neutral-dioxazine-purple whitespace-nowrap max-md:relative max-md:left-auto max-md:top-auto max-md:order-3 max-md:h-[min(10dvh,64px)] max-md:min-h-0 max-md:w-full max-md:max-w-[435px] max-md:rotate-0 max-md:text-[clamp(0.7rem,3.4vw,1rem)]"
-                        href="tel:+330769176317"
+                    <MotionReveal
+                        className="absolute left-[66.7%] top-[74.5%] z-20 h-[10%] w-[29.5%] max-md:relative max-md:left-auto max-md:top-auto max-md:order-3 max-md:h-[min(10dvh,64px)] max-md:min-h-0 max-md:w-full max-md:max-w-[435px]"
+                        delay={0.3}
+                        direction="scale"
                     >
-                        (+33) 07 69 17 63 17
-                    </a>
+                        <a
+                            className="flex h-full w-full rotate-[-9deg] items-center justify-center rounded-[30px] bg-sunshine-yellow px-[1.4%] text-center font-noto-sans text-[clamp(16px,2.1vw,30px)] leading-normal text-neutral-dioxazine-purple whitespace-nowrap max-md:rotate-0 max-md:text-[clamp(0.7rem,3.4vw,1rem)]"
+                            href="tel:+330769176317"
+                        >
+                            (+33) 07 69 17 63 17
+                        </a>
+                    </MotionReveal>
 
                     <div className="absolute left-[88.5%] top-[33%] z-30 h-[12%] w-[9%] rotate-[7deg] max-md:hidden">
                         <Image
@@ -124,18 +137,24 @@ export default function Contact() {
 
                     <ContactForm className="absolute left-[27.92%] top-[26.87%] z-10 h-[65.15%] w-[47.29%] max-md:relative max-md:left-auto max-md:top-auto max-md:order-4 max-md:h-[clamp(190px,41dvh,360px)] max-md:min-h-0 max-md:w-full max-md:max-w-[680px]" />
 
-                    <PageTitle
-                        accent2="Me"
-                        className="absolute left-[43.4%] top-[8.09%] z-10 whitespace-nowrap max-md:relative max-md:left-auto max-md:top-auto max-md:order-1 max-md:self-start max-md:whitespace-normal max-md:text-[clamp(1rem,6vw,2rem)] max-md:leading-none max-md:tracking-[-0.06em]"
-                        title="contact "
-                    />
+                    <MotionReveal
+                        className="absolute left-[43.4%] top-[8.09%] z-10 w-max max-md:relative max-md:left-auto max-md:top-auto max-md:order-1 max-md:self-start"
+                        delay={0.05}
+                    >
+                        <PageTitle
+                            accent2="Me"
+                            className="whitespace-nowrap max-md:whitespace-normal max-md:text-[clamp(1rem,6vw,2rem)] max-md:leading-none max-md:tracking-[-0.06em]"
+                            title="contact "
+                        />
+                    </MotionReveal>
                 </div>
             </section>
             <Footer
                 action={
                     <Button
                         className="h-[clamp(56px,6.11vw,88px)] gap-[clamp(12px,1.39vw,20px)] rounded-[53px] bg-[#fff7dd] px-[clamp(20px,2.22vw,32px)] py-[10px] text-[clamp(18px,2.78vw,40px)] text-neutral-dioxazine-purple backdrop-blur-[2px] max-md:h-14 max-md:gap-3 max-md:px-5 max-md:py-2 max-md:text-lg"
-                        href="https://example.com/cv.pdf"
+                        download="CV - Suzanne KAMARA.pdf"
+                        href="/CV%20-%20Suzanne%20KAMARA.pdf"
                         icon={
                             <Image
                                 alt=""
@@ -146,8 +165,6 @@ export default function Contact() {
                             />
                         }
                         label="Mon CV"
-                        rel="noopener noreferrer"
-                        target="_blank"
                         variant="active"
                     />
                 }

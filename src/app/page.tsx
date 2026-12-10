@@ -1,17 +1,11 @@
 "use client"
 
-import localFont from 'next/font/local'
-const MissFajardose = localFont({
-  src: '../assets/MissFajardose-Regular.ttf',
-})
+import { useEffect, useRef, useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
+import Image from "next/image";
+import LoadingScreen from "../components/LoadingScreen";
 
-const NotoSans = localFont({
-  src:'../assets/NotoSans-VariableFont_wdth,wght.ttf'
-})
-
-const KronaOne = localFont({
-  src: '../assets/KronaOne-Regular.ttf',
-})
+const LOADING_SCREEN_SESSION_KEY = "portfolio-loading-screen-seen";
 
 import { useRouter } from "next/navigation";
 import Link from "next/link";
@@ -28,8 +22,52 @@ import { useLanguage } from "../components/LanguageProvider";
 export default function Home() {
   const router = useRouter();
   const { lang, setLang } = useLanguage();
+  const prefersReducedMotion = useReducedMotion();
+  const [isLoadingScreenVisible, setIsLoadingScreenVisible] = useState(true);
+  const isFirstVisit = useRef<boolean | null>(null);
+  const loadingStartedAt = useRef<number | null>(null);
+
+  useEffect(() => {
+    if (isFirstVisit.current === null) {
+      isFirstVisit.current =
+        window.sessionStorage.getItem(LOADING_SCREEN_SESSION_KEY) !== "true";
+      loadingStartedAt.current = Date.now();
+
+      if (isFirstVisit.current) {
+        window.sessionStorage.setItem(LOADING_SCREEN_SESSION_KEY, "true");
+      }
+    }
+
+    const duration = isFirstVisit.current
+      ? prefersReducedMotion
+        ? 150
+        : 2500
+      : 0;
+    const elapsed = Date.now() - (loadingStartedAt.current ?? Date.now());
+
+    const timeoutId = window.setTimeout(
+      () => setIsLoadingScreenVisible(false),
+      Math.max(0, duration - elapsed),
+    );
+
+    return () => window.clearTimeout(timeoutId);
+  }, [prefersReducedMotion]);
+
+  const presentationText =
+    lang === "fr"
+      ? "Bienvenue sur le portfolio d'une étudiante aspirant à faire du développement web son métier. Je vous invite à en découvrir plus sur moi en cliquant sur le bouton en dessous, ou, sur l'ordinateur ou le personnage à droite. Bonne visite !..."
+      : "Welcome to the portfolio of a student aspiring to make web development her profession. I invite you to learn more about me by clicking on the button below, or, on the computer or the character on the right. Enjoy your visit! ...";
+  const shouldAnimatePresentation =
+    prefersReducedMotion === false && !isLoadingScreenVisible;
+
   return( 
-  <main className="relative h-[100dvh] overflow-hidden bg-[image:var(--bg-header)] text-white" data-node-id="138:129">
+  <>
+  <main
+    aria-hidden={isLoadingScreenVisible}
+    inert={isLoadingScreenVisible}
+    className="relative h-[100dvh] overflow-hidden bg-[image:var(--bg-header)] text-white"
+    data-node-id="138:129"
+  >
     <div
       className="absolute inset-x-0 bottom-0 h-[33vh] min-h-[440px] bg-top bg-no-repeat bg-cover"
       style={{ backgroundImage: `url(${OrbPlanet.src})` }}
@@ -40,15 +78,35 @@ export default function Home() {
         <Toggle className="max-md:h-12 max-md:w-[84px] max-md:text-sm" value={lang} onChange={setLang} />
       </div>
       <header className="absolute right-[8%] top-[8%] text-right max-md:relative max-md:right-auto max-md:top-auto max-md:mt-2">
-        <span className={`${MissFajardose.className} block text-[clamp(3rem,min(13.89vw,18dvh),12.5rem)] leading-[.65] text-white max-md:text-[clamp(1.75rem,10vw,3rem)]`}>Suzanne</span>
-        <span className={`${NotoSans.className} block text-[clamp(3rem,min(13.89vw,18dvh),12.5rem)] font-medium leading-[.9] text-white max-md:text-[clamp(1.75rem,10vw,3rem)]`}>kamara</span>
-        <span className={`${KronaOne.className} absolute -right-14 top-12 text-[clamp(3rem,min(18.05vw,30dvh),260px)] leading-none text-rose max-md:right-0 max-md:top-4 max-md:text-[clamp(2rem,10vw,3rem)]`}>*</span>
+        <Image
+          alt="Suzanne Kamara"
+          className="h-auto w-[clamp(280px,48vw,660px)] max-md:w-[min(70vw,340px)]"
+          height={302}
+          src="/text%20logo.svg"
+          width={831}
+        />
       </header>
       <section className="absolute left-[4.5%] top-[40.5%] z-10 w-[44.9%] max-w-[646px] max-md:relative max-md:left-auto max-md:top-auto max-md:w-full">
         <Paragraph className="text-[clamp(1rem,min(2.2vw,3dvh),2rem)] leading-[1.15] max-md:text-[clamp(0.75rem,3.8vw,1.1rem)]">
-          {lang === "fr"
-            ? "Bienvenue sur le portfolio d'une étudiante aspirant à faire du développement web son métier. Je vous invite à en découvrir plus sur moi en cliquant sur le bouton en dessous, ou, sur l'ordinateur ou le personnage à droite. Bonne visite !..."
-            : "Welcome to the portfolio of a student aspiring to make web development her profession. I invite you to learn more about me by clicking on the button below, or, on the computer or the character on the right. Enjoy your visit! ..."}
+          <span className="sr-only">{presentationText}</span>
+          <span aria-hidden="true" className="whitespace-pre-wrap">
+            {shouldAnimatePresentation
+              ? Array.from(presentationText).map((character, index) => (
+                  <motion.span
+                    animate={{ opacity: 1 }}
+                    initial={{ opacity: 0 }}
+                    key={`${lang}-${index}`}
+                    transition={{
+                      delay: index * 0.015,
+                      duration: 0.01,
+                      ease: "linear",
+                    }}
+                  >
+                    {character}
+                  </motion.span>
+                ))
+              : presentationText}
+          </span>
         </Paragraph>
         <Button
           variant="rainbow"
@@ -90,5 +148,11 @@ export default function Home() {
         </div>
       </div>
     </div>
-  </main>) ;
+  </main>
+  <LoadingScreen
+    isVisible={isLoadingScreenVisible}
+    reduceMotion={prefersReducedMotion ?? false}
+  />
+  </>
+  ) ;
 }

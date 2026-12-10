@@ -1,5 +1,6 @@
 "use client";
 
+import { motion, useReducedMotion } from "motion/react";
 import Button from "./ui/Button";
 import { useLanguage } from "./LanguageProvider";
 
@@ -9,6 +10,7 @@ interface ContactFormProps {
 
 export default function ContactForm({ className }: ContactFormProps) {
     const { lang } = useLanguage();
+    const shouldAnimate = useReducedMotion() === false;
     const copy = lang === "fr"
         ? {
             formLabel: "Formulaire de contact indisponible",
@@ -28,11 +30,26 @@ export default function ContactForm({ className }: ContactFormProps) {
         };
 
     return (
-        <form
+        <motion.form
             aria-label={copy.formLabel}
+            animate={{ opacity: 1, y: 0 }}
             className={`relative overflow-visible bg-neutral-dioxazine-purple/45 backdrop-blur-[4px] max-md:flex max-md:flex-col max-md:gap-[0.5dvh] max-md:p-2 ${className ?? ""}`}
+            initial={{ opacity: 0, y: 14 }}
+            transition={{
+                duration: shouldAnimate ? 0.45 : 0,
+                ease: "easeOut",
+            }}
         >
-            <div className="absolute left-[0.15%] top-[-0.5%] h-[20.1%] w-[99.4%] overflow-hidden bg-transparent max-md:relative max-md:left-auto max-md:top-auto max-md:h-[14%] max-md:w-full">
+            <motion.div
+                animate={{ opacity: 1, y: 0 }}
+                className="absolute left-[0.15%] top-[-0.5%] h-[20.1%] w-[99.4%] overflow-hidden bg-transparent max-md:relative max-md:left-auto max-md:top-auto max-md:h-[14%] max-md:w-full"
+                initial={{ opacity: 0, y: 10 }}
+                transition={{
+                    delay: shouldAnimate ? 0.1 : 0,
+                    duration: shouldAnimate ? 0.35 : 0,
+                    ease: "easeOut",
+                }}
+            >
                 <label
                     className="absolute left-[7.83%] top-[29.4%] font-krona-one text-[clamp(12px,1.67vw,24px)] uppercase text-neutral-white/45 max-md:left-2 max-md:top-0 max-md:text-[clamp(0.55rem,2.5vw,0.75rem)]"
                     htmlFor="contact-email"
@@ -47,9 +64,18 @@ export default function ContactForm({ className }: ContactFormProps) {
                     required
                     type="email"
                 />
-            </div>
+            </motion.div>
 
-            <div className="absolute left-[0.15%] top-[21.7%] h-[20.1%] w-[99.4%] overflow-hidden bg-transparent max-md:relative max-md:left-auto max-md:top-auto max-md:h-[14%] max-md:w-full">
+            <motion.div
+                animate={{ opacity: 1, y: 0 }}
+                className="absolute left-[0.15%] top-[21.7%] h-[20.1%] w-[99.4%] overflow-hidden bg-transparent max-md:relative max-md:left-auto max-md:top-auto max-md:h-[14%] max-md:w-full"
+                initial={{ opacity: 0, y: 10 }}
+                transition={{
+                    delay: shouldAnimate ? 0.22 : 0,
+                    duration: shouldAnimate ? 0.35 : 0,
+                    ease: "easeOut",
+                }}
+            >
                 <label
                     className="absolute left-[7.83%] top-[29.4%] font-krona-one text-[clamp(12px,1.67vw,24px)] uppercase text-neutral-white/45 max-md:left-2 max-md:top-0 max-md:text-[clamp(0.55rem,2.5vw,0.75rem)]"
                     htmlFor="contact-object"
@@ -64,9 +90,18 @@ export default function ContactForm({ className }: ContactFormProps) {
                     required
                     type="text"
                 />
-            </div>
+            </motion.div>
 
-            <div className="absolute left-[0.15%] top-[44%] h-[53.5%] w-[99.4%] overflow-hidden bg-transparent max-md:relative max-md:left-auto max-md:top-auto max-md:h-[43%] max-md:w-full">
+            <motion.div
+                animate={{ opacity: 1, y: 0 }}
+                className="absolute left-[0.15%] top-[44%] h-[53.5%] w-[99.4%] overflow-hidden bg-transparent max-md:relative max-md:left-auto max-md:top-auto max-md:h-[43%] max-md:w-full"
+                initial={{ opacity: 0, y: 10 }}
+                transition={{
+                    delay: shouldAnimate ? 0.34 : 0,
+                    duration: shouldAnimate ? 0.35 : 0,
+                    ease: "easeOut",
+                }}
+            >
                 <label
                     className="absolute left-[8.56%] top-[11.6%] font-krona-one text-[clamp(12px,1.67vw,24px)] uppercase text-neutral-white/45 max-md:left-2 max-md:top-1 max-md:text-[clamp(0.55rem,2.5vw,0.75rem)]"
                     htmlFor="contact-message"
@@ -80,7 +115,7 @@ export default function ContactForm({ className }: ContactFormProps) {
                     name="message"
                     required
                 />
-            </div>
+            </motion.div>
 
             <Button
                 Btype="submit"
@@ -97,6 +132,6 @@ export default function ContactForm({ className }: ContactFormProps) {
             >
                 {copy.unavailable}
             </div>
-        </form>
+        </motion.form>
     );
 }
